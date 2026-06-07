@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Guidance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Student Career Guidance System</h2>
+
+<form>
+
+    <label>Name</label>
+    <input type="text" placeholder="Enter Name">
+
+    <label>Email</label>
+    <input type="email" placeholder="Enter Email">
+
+    <label>Education Type</label>
+    <select id="educationType">
+        <option value="">Select</option>
+        <option value="class">Class 12th</option>
+        <option value="graduate">Graduate</option>
+    </select>
+
+    <!-- CLASS SECTION -->
+    <div id="classSection" style="display:none">
+
+        <label>Stream</label>
+        <select id="stream">
+            <option value="">Select Stream</option>
+            <option value="maths">Maths</option>
+            <option value="bio">Bio</option>
+            <option value="commerce">Commerce</option>
+            <option value="arts">Arts</option>
+        </select>
+
+    </div>
+
+    <!-- GRADUATE SECTION -->
+    <div id="graduateSection" style="display:none">
+
+        <label>Course</label>
+        <select id="course">
+            <option value="">Select Course</option>
+            <option value="btech">B.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="bsc">B.Sc</option>
+            <option value="bba">BBA</option>
+            <option value="bcom">B.Com</option>
+            <option value="ba">BA</option>
+        </select>
+
+    </div>
+
+    <button type="button" id="careerBtn">Get Career Suggestion</button>
+
+    <p id="careerResult"></p>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
